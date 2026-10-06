@@ -23,6 +23,7 @@ dependencies:
   - stage: rock5b
   - stage: rock5b-plus
   - stage: rock5t
+  - stage: soquartz-cm4
   - stage: turingrk1
   - stage: profiles
   - stage: u-boot-friendlyelec-cm3588-nas
@@ -66,6 +67,8 @@ dependencies:
   - stage: u-boot-rock5b-plus
     platform: linux/arm64
   - stage: u-boot-rock5t
+    platform: linux/arm64
+  - stage: u-boot-soquartz-cm4
     platform: linux/arm64
   - stage: u-boot-turingrk1
     platform: linux/arm64
@@ -153,6 +156,10 @@ dependencies:
     platform: linux/arm64
     from: /dtb/rockchip/rk3588-rock-5t.dtb
     to: /rootfs/artifacts/arm64/dtb/rockchip/rk3588-rock-5t.dtb
+  - image: "{{ .BUILD_ARG_PKGS_PREFIX }}/kernel:{{ .BUILD_ARG_PKGS }}"
+    platform: linux/arm64
+    from: /dtb/rockchip/rk3566-soquartz-cm4.dtb
+    to: /rootfs/artifacts/arm64/dtb/rockchip/rk3566-soquartz-cm4.dtb
   - image: "{{ .BUILD_ARG_PKGS_PREFIX }}/kernel:{{ .BUILD_ARG_PKGS }}"
     platform: linux/arm64
     from: /dtb/rockchip/rk3588-turing-rk1.dtb

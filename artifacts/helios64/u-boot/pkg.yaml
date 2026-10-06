@@ -9,16 +9,16 @@ dependencies:
   - stage: arm-trusted-firmware-rk3399
 steps:
   - sources:
-      - url: https://ftp.denx.de/pub/u-boot/u-boot-2022.07.tar.bz2
-        destination: u-boot.tar.bz2
-        sha256: "92b08eb49c24da14c1adbf70a71ae8f37cc53eeb4230e859ad8b6733d13dcf5e"
-        sha512: "e1b3621dafac876c644ffb3d24b6e2380f5a78454c420a5b17d174e3f0b57731a95cfbff28ae7d0af4493f4bbf8d21e7f9236d61bb2414ed12295332b3d557b6"
+      - url: https://github.com/u-boot/u-boot/archive/refs/tags/v2022.07.tar.gz
+        destination: u-boot.tar.gz
+        sha256: "1730dea306c016348efe641d812d4974745be3910af4769aecef740de549c81b"
+        sha512: "ad989e5bcee09976b193bb667bddb2b9f2664eeb40e15d915c9cc663622b43e83334fcf648f0ce1591aef7b9884d1b75a827cdaab4671463faf3a5788021b449"
     env:
       SOURCE_DATE_EPOCH: {{ .BUILD_ARG_SOURCE_DATE_EPOCH }}
     prepare:
       # helios64-rk3399
       - |
-        tar xf u-boot.tar.bz2 --strip-components=1
+        tar xf u-boot.tar.gz --strip-components=1
 
         patch -p1 < /pkg/patches/add-helios64.patch
       - |

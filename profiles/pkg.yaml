@@ -43,5 +43,7 @@ finalize:
     to: /rootfs/profiles
   - from: /pkg/rock5t
     to: /rootfs/profiles
+  - from: /pkg/soquartz-cm4
+    to: /rootfs/profiles
   - from: /pkg/turingrk1
     to: /rootfs/profiles
