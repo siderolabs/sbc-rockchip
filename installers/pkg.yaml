@@ -13,6 +13,7 @@ dependencies:
   - stage: orangepi-r1-plus-lts
   - stage: radxa-zero-3e
   - stage: rock64
+  - stage: rockpi-e
   - stage: rockpro64
   - stage: rockpi4
   - stage: rockpi4c
@@ -47,6 +48,8 @@ dependencies:
   - stage: u-boot-radxa-zero-3
     platform: linux/arm64
   - stage: u-boot-rock64
+    platform: linux/arm64
+  - stage: u-boot-rockpi-e
     platform: linux/arm64
   - stage: u-boot-rockpro64
     platform: linux/arm64
@@ -116,6 +119,10 @@ dependencies:
     platform: linux/arm64
     from: /dtb/rockchip/rk3328-rock64.dtb
     to: /rootfs/artifacts/arm64/dtb/rockchip/rk3328-rock64.dtb
+  - image: "{{ .BUILD_ARG_PKGS_PREFIX }}/kernel:{{ .BUILD_ARG_PKGS }}"
+    platform: linux/arm64
+    from: /dtb/rockchip/rk3328-rock-pi-e.dtb
+    to: /rootfs/artifacts/arm64/dtb/rockchip/rk3328-rock-pi-e.dtb
   - image: "{{ .BUILD_ARG_PKGS_PREFIX }}/kernel:{{ .BUILD_ARG_PKGS }}"
     platform: linux/arm64
     from: /dtb/rockchip/rk3399-rockpro64-v2.dtb

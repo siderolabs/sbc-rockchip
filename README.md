@@ -24,6 +24,7 @@ This repo provides the overlay for RockChip based Talos image.
 | rock5b-plus             | Radxa ROCK 5B+          | RK3588  | Overlay for Radxa ROCK 5B+                     |
 | rock5t                  | Radxa ROCK 5T           | RK3588  | Overlay for Radxa ROCK 5T                      |
 | rock64                  | Pine64 Rock64           | RK3328  | Overlay for Pine64 Rock64                      |
+| rockpi-e                | Radxa ROCK Pi E         | RK3328  | Overlay for Radxa ROCK Pi E                    |
 | rockpi4                 | Rock Pi 4A,Rock Pi 4B   | RK3399  | Generic overlay for Rock Pi 4A and Rock Pi 4B  |
 | rockpi4c                | Rock Pi 4C              | RK3399  | Overlay for Rock Pi 4C                         |
 | rockpro64               | Pine64 ROCKPro64        | RK3399  | Overlay for Pine64 ROCKPro64                   |

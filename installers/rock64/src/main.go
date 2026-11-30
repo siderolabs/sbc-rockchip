@@ -40,7 +40,7 @@ func (i *rock64) GetOptions(_ context.Context, extra rock64ExtraOptions) (overla
 		Name: board,
 		KernelArgs: []string{
 			"console=tty0",
-			"ttyS2,115200n8",
+			"console=ttyS2,1500000n8",
 			"sysctl.kernel.kexec_load_disabled=1",
 			"talos.dashboard.disabled=1",
 		},
