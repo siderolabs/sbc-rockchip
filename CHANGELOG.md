@@ -1,3 +1,44 @@
+## [sbc-rockchip 0.3.1](https://github.com/siderolabs/sbc-rockchip/releases/tag/v0.3.1) (2026-12-07)
+
+Welcome to the v0.3.1 release of sbc-rockchip!
+
+
+
+Please try out the release binaries and report any issues at
+https://github.com/siderolabs/sbc-rockchip/issues.
+
+### New Boards
+
+* Pine64 SOQuartz (RK3566) on a Raspberry Pi CM4 carrier board: `soquartz-cm4`
+* Radxa ROCK Pi E (RK3328): `rockpi-e`
+
+
+### Pine64 Rock64
+
+The serial console kernel argument has been fixed to `console=ttyS2,1500000n8`
+(previously it was `ttyS2,115200n8` without the `console=` prefix, so it had no effect).
+
+
+### Contributors
+
+* Fritz Schaal
+* Tom Plant
+
+### Changes
+<details><summary>2 commits</summary>
+<p>
+
+* [`8e3336c`](https://github.com/siderolabs/sbc-rockchip/commit/8e3336c84b6274c87522e715760f4b3f2621a9db) feat: add support for radxa rock pi e
+* [`33590bd`](https://github.com/siderolabs/sbc-rockchip/commit/33590bd40597b562e781408a7e6ee2fd5d84c379) feat: support the Pine64 SOQuartz CM4 module
+</p>
+</details>
+
+### Dependency Changes
+
+This release has no dependency changes
+
+Previous release can be found at [v0.3.0](https://github.com/siderolabs/sbc-rockchip/releases/tag/v0.3.0)
+
 ## [sbc-rockchip 0.3.0](https://github.com/siderolabs/sbc-rockchip/releases/tag/v0.3.0) (2026-11-02)
 
 Welcome to the v0.3.0 release of sbc-rockchip!

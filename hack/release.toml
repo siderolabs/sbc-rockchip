@@ -5,24 +5,23 @@ project_name = "sbc-rockchip"
 github_repo = "siderolabs/sbc-rockchip"
 match_deps = "^github.com/(siderolabs/[a-zA-Z0-9-]+)$"
 
-previous = "v0.2.1"
+previous = "v0.3.0"
 pre_release = false
 
 [notes]
 
-    [notes.updates]
-        title = "Component Updates"
+    [notes.boards]
+        title = "New Boards"
         description = """\
-* Linux: 7.3 (via siderolabs/pkgs)
-* U-Boot: 2026.10
-* Trusted Firmware-A: lts-v2.14.11
+* Pine64 SOQuartz (RK3566) on a Raspberry Pi CM4 carrier board: `soquartz-cm4`
+* Radxa ROCK Pi E (RK3328): `rockpi-e`
 """
 
-    [notes.turingrk1]
-        title = "Turing RK1"
+    [notes.rock64]
+        title = "Pine64 Rock64"
         description = """\
-The Turing RK1 device tree now comes from the Talos kernel (Linux 7.3), which enables the NPU (RKNN) upstream,
-so the separately built and patched device tree is no longer needed.
+The serial console kernel argument has been fixed to `console=ttyS2,1500000n8`
+(previously it was `ttyS2,115200n8` without the `console=` prefix, so it had no effect).
 """
 
 [make_deps]
